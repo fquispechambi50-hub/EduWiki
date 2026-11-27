@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduWiki | Apuntes de tecnología y multimedia</title>
+  <meta name="description" content="Cinco módulos de apuntes con explicaciones, infografías y guías de práctica: nube, producción audiovisual, edición, programación con bloques, hardware y redes.">
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos Modulares -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-root-path="./" data-fx="hero">
+
+  <!-- Encabezado Superior -->
+  <header class="site-header">
+    <div class="header-left">
+      <a href="index.html" class="site-logo">
+        <div class="site-logo-icon">E</div>
+        <span>EduWiki</span>
+      </a>
+    </div>
+
+    <div class="header-right">
+      <ul class="header-links">
+        <li><a href="#cursos" class="header-link active">Módulos</a></li>
+        <li><a href="courses/almacenamiento-nube/index.html" class="header-link">01 Nube</a></li>
+        <li><a href="courses/produccion-audiovisual/index.html" class="header-link">02 Audiovisual</a></li>
+        <li><a href="courses/edicion-audiovisual/index.html" class="header-link">03 Edición</a></li>
+        <li><a href="courses/desarrollo-apps/index.html" class="header-link">04 Apps y juegos</a></li>
+        <li><a href="courses/computadoras-redes-seguridad/index.html" class="header-link">05 Hardware y redes</a></li>
+      </ul>
+
+      <!-- Botón de Modo Claro / Oscuro -->
+      <button class="theme-toggle-btn" id="theme-toggle" aria-label="Alternar modo visual"></button>
+    </div>
+  </header>
+
+  <!-- Contenedor Principal de la Portada -->
+  <main class="home-container">
+
+    <!-- Hero: ocupa la primera pantalla -->
+    <section class="hero-section" data-enter>
+      <div class="hero-tag" style="--i: 0">EduWiki &middot; Centro de recursos</div>
+      <h1 class="hero-title" style="--i: 1">
+        Apuntes de <span>tecnología y multimedia</span> de 1.º a 5.º
+      </h1>
+      <p class="hero-subtitle" style="--i: 2">
+        Explicaciones, infografías, videos y guías de práctica para estudiar a tu ritmo: nube, producción audiovisual, edición, programación con bloques, hardware y redes.
+      </p>
+      <div class="hero-actions" style="--i: 3">
+        <a href="courses/almacenamiento-nube/index.html" class="btn btn-primary">
+          <span>Empezar el Módulo 1</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="#cursos" class="btn btn-secondary">
+          <span>Ver los 5 módulos</span>
+        </a>
+      </div>
+      <ul class="hero-facts" style="--i: 4">
+        <li><span class="hero-fact-value">5</span><span class="hero-fact-label">módulos</span></li>
+        <li><span class="hero-fact-value">6</span><span class="hero-fact-label">guías de estudio</span></li>
+        <li><span class="hero-fact-value">115 min</span><span class="hero-fact-label">de lectura en total</span></li>
+      </ul>
+    </section>
+
+    <!-- Sección de Cursos y Materias -->
+    <section id="cursos" class="courses-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Módulos</h2>
+          <p class="section-subtitle">Elige un módulo para abrir sus apuntes.</p>
+        </div>
+      </div>
+
+      <!-- Tarjetas Generadas Dinámicamente desde js/nav-data.js -->
+      <div class="courses-grid" id="home-courses-grid">
+        <!-- Renderizado por js/main.js -->
+      </div>
+    </section>
+
+    <!-- Qué incluye cada lección -->
+    <section class="about-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Pensado para estudiar</h2>
+          <p class="section-subtitle">Lo que encuentras dentro de cada lección.</p>
+        </div>
+      </div>
+      <ul class="about-grid">
+        <li class="about-item">
+          <span class="about-item-num">01</span>
+          <h3>Buscador en el menú</h3>
+          <p>Filtra las lecciones por título o etiqueta mientras escribes.</p>
+        </li>
+        <li class="about-item">
+          <span class="about-item-num">02</span>
+          <h3>Índice de la lección</h3>
+          <p>&ldquo;En esta página&rdquo; resalta en qué parte vas leyendo mientras bajas.</p>
+        </li>
+        <li class="about-item">
+          <span class="about-item-num">03</span>
+          <h3>Código para copiar</h3>
+          <p>Cada bloque de código trae su botón para copiarlo con un clic.</p>
+        </li>
+        <li class="about-item">
+          <span class="about-item-num">04</span>
+          <h3>Modo claro y oscuro</h3>
+          <p>Sigue la preferencia de tu sistema y recuerda la que elijas.</p>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Palabras de los módulos que flotan en el fondo del hero (js/keyword-field.js) -->
+  <div class="keyword-field" id="keyword-field" role="group" aria-label="Palabras de los módulos: cada una abre su lección">
+    <p class="kw-hint">Cada palabra abre su módulo</p>
+  </div>
+
+  <!-- Pie de Página -->
+  <footer class="site-footer">
+    <p>EduWiki &bull; Centro de Ayuda y Recursos Educativos &bull; <span id="current-year"></span></p>
+  </footer>
+
+  <!-- Scripts Modulares -->
+  <script src="js/theme.js"></script>
+  <script src="js/nav-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/keywords.js"></script>
+  <script src="js/keyword-field.js"></script>
+  <script src="js/bg.js"></script>
+</body>
+</html>
